@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "babel-loader": "^6.2.10",
-    "css-loader": "^0.26.1",
+    "css-loader": "^7.1.4",
     "extract-text-webpack-plugin": "^2.0.0-beta",
     "sass-loader": "^4.1.1",
     "style-loader": "^0.13.1",
